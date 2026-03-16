@@ -1,0 +1,35 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Office temporary files
+~$*.docx
+~$*.odt
+~$*.pptx
+
+# Linux swap files
+*.swp
+*.swo
+
+# Editor folders
+.vscode/
+.idea/
+
+# Python cache (in case scripts are added later)
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+
+# Large files that should not be pushed accidentally
+*.pcap
+*.pcapng
+*.iso
+*.img
